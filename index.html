@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>直到作品集变成一颗酸橙 · Bigarade</title>
+  <meta name="description" content="步一凡的游戏策划作品集。拆开信封，阅读游戏设计与玩法，前往 TapTap 试玩。">
+  <link rel="icon" href="assets/7.png">
+  <link rel="stylesheet" href="sky.css">
+  <script defer src="mail.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="wave" viewBox="0 0 90 26">
+      <path d="M1 5Q12-1 23 5T45 5T67 5T89 5M1 13Q12 7 23 13T45 13T67 13T89 13M1 21Q12 15 23 21T45 21T67 21T89 21"/>
+    </symbol>
+  </svg>
+  <div class="sky" aria-hidden="true">
+    <svg class="track" viewBox="0 0 1440 400" preserveAspectRatio="none">
+      <path d="M-20 214Q70 224 164 178C285 122 287 230 217 203S302 96 423 140M1510 118C1369 112 1305 250 1198 187S1233 112 1237 145Q1245 209 1007 155"/>
+    </svg>
+    <img class="stars s1" src="assets/27.png" alt=""><img class="stars s2" src="assets/27.png" alt="">
+    <img class="stars s3" src="assets/27.png" alt="">
+  </div>
+  <header>
+    <div class="logo"><img src="assets/7.png" alt="">Bigarade</div>
+    <nav aria-label="个人主页">
+      <a href="https://github.com/Bigarade-V" target="_blank" rel="noopener">GitHub<svg><use href="#external"/></svg></a>
+      <a href="https://www.taptap.cn/user/758191507/creator-archive" target="_blank" rel="noopener">TapTap<svg><use href="#external"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <div class="headline">
+      <h1>
+        <svg class="wordmark" role="img" aria-label="直到作品集变成一颗酸橙" viewBox="-8 -9 954 460">
+          <title>直到作品集变成一颗酸橙</title>
+          <defs>
+            <image id="print" href="assets/orange.png" width="804" height="421"/>
+            <clipPath id="prefix"><rect x="75" y="195" width="271" height="145"/></clipPath>
+            <clipPath id="citrus"><rect x="346" y="195" width="368" height="145"/></clipPath>
+            <filter id="orange-ink" color-interpolation-filters="sRGB">
+              <feFlood flood-color="#f47c22"/>
+              <feComposite in2="SourceAlpha" operator="in"/>
+            </filter>
+            <clipPath id="english-blue"><rect x="479" y="345" width="48" height="76"/><rect x="728" y="345" width="76" height="76"/></clipPath>
+            <clipPath id="english-orange"><rect x="527" y="345" width="201" height="76"/></clipPath>
+            <filter id="deep-orange-ink" color-interpolation-filters="sRGB">
+              <feFlood flood-color="#ce5714"/>
+              <feComposite in2="SourceAlpha" operator="in"/>
+            </filter>
+            <filter id="rim" x="-5%" y="-8%" width="110%" height="116%" color-interpolation-filters="sRGB">
+              <feMorphology in="SourceAlpha" operator="dilate" radius="5"/>
+              <feGaussianBlur stdDeviation="1.25"/>
+              <feComponentTransfer result="outline"><feFuncA type="linear" slope="2"/></feComponentTransfer>
+              <feFlood flood-color="#fffef9"/>
+              <feComposite in2="outline" operator="in" result="white"/>
+              <feComposite in="SourceGraphic" in2="white" operator="over"/>
+            </filter>
+          </defs>
+          <g class="lettering">
+            <svg width="234" height="195" viewBox="0 0 234 195"><use href="#print"/></svg>
+            <image href="assets/title.svg" x="231" y="38" width="419" height="156"/>
+            <svg x="650" width="286" height="193" viewBox="518 0 286 193"><use href="#print"/></svg>
+            <svg x="122" y="197" width="693" height="157" viewBox="75 195 639 145">
+              <use href="#print" clip-path="url(#prefix)"/>
+              <use href="#print" clip-path="url(#citrus)" filter="url(#orange-ink)"/>
+            </svg>
+            <g transform="translate(22 10) scale(1.06 1)">
+              <svg x="0" y="350" width="206" height="76" viewBox="6 345 206 76"><use href="#print"/></svg>
+              <image href="assets/portfolio.svg" x="208" y="351" width="186" height="70"/>
+              <svg x="397" y="350" width="148" height="76" viewBox="330 345 148 76"><use href="#print"/></svg>
+              <path d="M548 384c3-8-10-5-6 0s12 6 8 12c-4 5-15 0-9-4" fill="none" stroke="#1368c0" stroke-width="4" stroke-linecap="round"/>
+              <svg x="565" y="350" width="325" height="76" viewBox="479 345 325 76">
+                <use href="#print" clip-path="url(#english-blue)"/>
+                <use href="#print" clip-path="url(#english-orange)" filter="url(#deep-orange-ink)"/>
+              </svg>
+            </g>
+          </g>
+        </svg>
+      </h1>
+      <img src="assets/flight.webp" class="plane" alt="">
+    </div>
+    <section class="carousel" aria-label="游戏作品" aria-roledescription="轮播" tabindex="0">
+      <div class="letters"></div>
+    </section>
+    <div class="controls">
+      <button class="prev round" aria-label="上一封"><svg><use href="#arrow"/></svg></button>
+      <div class="dots" role="group" aria-label="选择信件"></div>
+      <button class="next round" aria-label="下一封"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </main>
+  <footer><span>© Bigarade · 步一凡</span><button class="credit">素材说明</button></footer>
+  <template id="envelope">
+      <span class="paper">
+        <span class="flap"></span>
+        <span class="photo"></span>
+        <span class="fold fold-l"></span><span class="fold fold-r"></span>
+        <span class="front"></span>
+        <svg class="seams" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 10.5 48.6 39q1.4.82 2.8 0L100 10.5M0 69 30.5 28.4M100 69 69.5 28.4"/>
+        </svg>
+        <span class="perforation"><span class="stamp"><img alt=""></span></span>
+        <span class="postmark"><span>BIGARADE</span><b></b><svg><use href="#wave"/></svg></span>
+        <span class="copy"><strong></strong><span class="genre"></span><span class="summary"></span></span>
+        <img class="visitor" alt="" draggable="false">
+      </span>
+  </template>
+  <dialog aria-labelledby="subject">
+    <button class="close round" aria-label="关闭"><svg><use href="#x"/></svg></button>
+    <article></article>
+  </dialog>
+  <dialog id="viewer" aria-label="游戏截图大图">
+    <img alt="">
+    <div class="viewer-tools">
+      <button class="round before" aria-label="上一张"><svg><use href="#arrow"/></svg></button>
+      <output aria-live="polite"></output>
+      <button class="round after" aria-label="下一张"><svg><use href="#arrow"/></svg></button>
+      <button class="round dismiss" aria-label="关闭大图"><svg><use href="#x"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

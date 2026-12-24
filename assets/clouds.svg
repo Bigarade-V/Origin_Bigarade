@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 880" preserveAspectRatio="none">
+ <defs>
+   <linearGradient id="haze" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient>
+   <path id="cloud" d="M-15 62Q1 42 38 44C48 22 68 17 88 23C111-20 172-15 188 24Q230 16 243 49Q288 45 317 62Z"/>
+   <filter id="tooth" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB">
+     <feTurbulence baseFrequency=".021 .024" numOctaves="3" type="fractalNoise" result="t"/>
+     <feDisplacementMap in="SourceGraphic" in2="t" scale="13" xChannelSelector="R" yChannelSelector="G"/>
+   </filter>
+ </defs>
+ <g fill="url(#haze)" filter="url(#tooth)">
+   <use href="#cloud" transform="translate(-139 113) scale(1.2 1.1)" opacity=".79"/>
+   <use href="#cloud" transform="translate(178 235) scale(.55 .43)" opacity=".52"/>
+   <use href="#cloud" transform="translate(1465 69) scale(-.82 .72)" opacity=".65"/>
+   <use href="#cloud" transform="translate(1175 236) scale(1.32 1.21)" opacity=".82"/>
+   <use href="#cloud" transform="translate(-226 315) scale(1.4 1.24)" opacity=".56"/>
+ </g>
+ <g filter="url(#tooth)">
+   <path fill="#f7fdff" opacity=".62" d="M-30 510Q45 471 110 544Q167 531 213 604C322 566 381 620 387 670Q483 643 544 719Q650 672 740 749Q824 699 885 716Q901 656 985 666C1015 561 1147 555 1192 601Q1211 561 1277 564C1315 451 1411 436 1480 472V910H-30Z"/>
+   <path fill="#f8fdff" d="M-25 592Q61 585 89 663Q179 623 231 703C308 681 348 695 385 756Q452 744 469 796Q552 777 617 824Q721 802 805 836Q858 777 927 781Q966 697 1072 732C1085 678 1145 639 1214 664Q1231 584 1339 597Q1363 530 1475 540V910H-25Z"/>
+   <path fill="#d3effd" opacity=".73" d="M-30 643Q24 636 45 696Q133 659 164 743Q233 727 254 771Q337 763 350 810L476 895H-30ZM1455 598Q1369 577 1361 673C1314 641 1259 659 1252 728Q1195 699 1152 746Q1093 745 1062 810L931 882H1460Z"/>
+   <path fill="#fffefb" d="M-20 729C62 689 113 738 123 792Q145 775 176 787C206 735 295 756 311 816Q381 765 423 839Q497 818 544 860Q661 834 724 864Q819 815 883 846Q978 786 1052 831C1086 760 1171 790 1190 811Q1242 718 1321 752Q1373 671 1470 716V921H-20Z"/>
+ </g>
+</svg>
